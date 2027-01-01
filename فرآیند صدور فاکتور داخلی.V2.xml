@@ -1,0 +1,3080 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions exporter="Visual Paradigm" exporterVersion="1" id="Definition" targetNamespace="http://www.omg.org/bpmn20" xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:omgdc="http://www.omg.org/spec/DD/20100524/DC" xmlns:omgdi="http://www.omg.org/spec/DD/20100524/DI" xmlns:vp="http://www.visual-paradigm.com/bpmn/vpspecificcontent" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL http://www.omg.org/spec/BPMN/20100501/BPMN20.xsd">
+	<collaboration id="collaboration-_1">
+		<extensionElements>
+			<vp:Extensions>
+				<vp:DiagramExtension Idref="diagram-_1">
+					<vp:VpId Value="mAYqi0WGAqACZw3W"/>
+					<vp:DiagramProperties>
+						<vp:StringProperty Name="userID" Value="1"/>
+						<vp:StringProperty Name="pmCreateDateTime" Value="1798808297497"/>
+						<vp:StringProperty Name="pmLastModified" Value="1798820784356"/>
+						<vp:DoubleProperty Name="teamworkCreateDateTime" Value="0"/>
+						<vp:IntegerProperty Name="connectorStyle" Value="5"/>
+						<vp:IntegerProperty Name="connectionPointStyle" Value="1"/>
+						<vp:BooleanProperty Name="maximized" Value="true"/>
+						<vp:IntegerProperty Name="x" Value="0"/>
+						<vp:IntegerProperty Name="y" Value="0"/>
+						<vp:IntegerProperty Name="width" Value="1894"/>
+						<vp:IntegerProperty Name="height" Value="892"/>
+						<vp:ModelRefProperty Name="parentModel">
+							<vp:ModelRef Id="BP01_BP03_BP07" ModelType="BPSubProcess" Name="فرآیند صدور فاکتور داخلی">
+								<vp:Model id="BP01_BP03_BP07" name="فرآیند صدور فاکتور داخلی">
+									<vp:VpId Value="DJ1vM0WGAqACZyF2"/>
+									<vp:ModelType Value="BPSubProcess"/>
+									<vp:ParentRef/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798735051056"/>
+										<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+										<vp:StringProperty Name="userID" Value="BP07"/>
+										<vp:StringProperty Name="userIDParent" Value="WBB5M0WGAqACZ.kJ"/>
+										<vp:IntegerProperty Name="userIDLastNumericValue" Value="63"/>
+										<vp:StringProperty Name="diagramId" Value="diagram-_1"/>
+									</vp:ModelProperties>
+									<vp:Children>
+										<vp:Model id="BP01_BP03_BP07_BP01" name="">
+											<vp:VpId Value="F1P7i0WGAqACZzJW"/>
+											<vp:ModelType Value="BPStartEvent"/>
+											<vp:ParentRef Idref="BP01_BP03_BP07"/>
+											<vp:ModelProperties>
+												<vp:StringProperty Name="pmCreateDateTime" Value="1798817434344"/>
+												<vp:StringProperty Name="pmLastModified" Value="1798817462465"/>
+												<vp:StringProperty Name="userID" Value="BP01"/>
+												<vp:StringProperty Name="userIDParent" Value="DJ1vM0WGAqACZyF2"/>
+											</vp:ModelProperties>
+										</vp:Model>
+										<vp:Model id="BP01_BP03_BP07_BP02" name="">
+											<vp:VpId Value="qtP7i0WGAqACZzJh"/>
+											<vp:ModelType Value="BPEndEvent"/>
+											<vp:ParentRef Idref="BP01_BP03_BP07"/>
+											<vp:ModelProperties>
+												<vp:StringProperty Name="pmCreateDateTime" Value="1798817434453"/>
+												<vp:StringProperty Name="pmLastModified" Value="1798817462465"/>
+												<vp:StringProperty Name="userID" Value="BP02"/>
+												<vp:StringProperty Name="userIDParent" Value="DJ1vM0WGAqACZyF2"/>
+											</vp:ModelProperties>
+										</vp:Model>
+										<vp:Model id="BP01_BP03_BP07_BP63" name="Fartak">
+											<vp:VpId Value="g0Wqi0WGAqACZw3r"/>
+											<vp:ModelType Value="BPPool"/>
+											<vp:ParentRef Idref="BP01_BP03_BP07"/>
+											<vp:ModelProperties>
+												<vp:StringProperty Name="pmCreateDateTime" Value="1798808380097"/>
+												<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+												<vp:StringProperty Name="userID" Value="BP63"/>
+												<vp:StringProperty Name="userIDParent" Value="DJ1vM0WGAqACZyF2"/>
+												<vp:IntegerProperty Name="userIDLastNumericValue" Value="4"/>
+											</vp:ModelProperties>
+											<vp:Children>
+												<vp:Model id="BP01_BP03_BP07_BP63_BP01" name="SAL / Expert - SR">
+													<vp:VpId Value="CMWqi0WGAqACZw3v"/>
+													<vp:ModelType Value="BPLane"/>
+													<vp:ParentRef Idref="BP01_BP03_BP07_BP63"/>
+													<vp:ModelProperties>
+														<vp:StringProperty Name="pmCreateDateTime" Value="1798808380176"/>
+														<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+														<vp:StringProperty Name="userID" Value="BP01"/>
+														<vp:StringProperty Name="userIDParent" Value="g0Wqi0WGAqACZw3r"/>
+														<vp:IntegerProperty Name="userIDLastNumericValue" Value="15"/>
+													</vp:ModelProperties>
+													<vp:Children>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP01_BP01" name="شروع">
+															<vp:VpId Value="NWOmi0WGAqACZyJq"/>
+															<vp:ModelType Value="BPStartEvent"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP01"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798809437868"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+																<vp:StringProperty Name="userID" Value="BP01"/>
+																<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+															</vp:ModelProperties>
+														</vp:Model>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP01_BP02" name="دریافت درخواست خرید مشتری">
+															<vp:VpId Value="irumi0WGAqACZyJw"/>
+															<vp:ModelType Value="BPTask"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP01"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798809443665"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+																<vp:StringProperty Name="userID" Value="BP02"/>
+																<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+																<vp:ModelProperty Name="taskType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP01_BP03" name="مذاکره با مشتری">
+															<vp:VpId Value="Y4Yui0WGAqACZyRa"/>
+															<vp:ModelType Value="BPTask"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP01"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798810395078"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+																<vp:StringProperty Name="userID" Value="BP03"/>
+																<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+																<vp:ModelProperty Name="taskType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP01_BP04" name="صدور پیش‌فاکتور">
+															<vp:VpId Value="wYiui0WGAqACZyRv"/>
+															<vp:ModelType Value="BPTask"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP01"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798810440067"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+																<vp:StringProperty Name="userID" Value="BP04"/>
+																<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+																<vp:ModelProperty Name="taskType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP01_BP05" name="آیا مشتری تایید کرد؟">
+															<vp:VpId Value="jxmui0WGAqACZyR9"/>
+															<vp:ModelType Value="BPGateway"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP01"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798810474737"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+																<vp:StringProperty Name="userID" Value="BP05"/>
+																<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+																<vp:ModelProperty Name="gatewayType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP01_BP06" name="ارائه شروط جدید و مذاکره">
+															<vp:VpId Value="i_g.i0WGAqACZyT6"/>
+															<vp:ModelType Value="BPTask"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP01"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798810902481"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+																<vp:StringProperty Name="userID" Value="BP06"/>
+																<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+																<vp:ModelProperty Name="taskType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP01_BP14" name="اطلاع‌رسانی به مشتری">
+															<vp:VpId Value="b4w5i0WGAqACZyii"/>
+															<vp:ModelType Value="BPTask"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP01"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798813004278"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651044"/>
+																<vp:StringProperty Name="userID" Value="BP14"/>
+																<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+																<vp:ModelProperty Name="taskType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+													</vp:Children>
+												</vp:Model>
+												<vp:Model id="BP01_BP03_BP07_BP63_BP02" name="SAL / Manager - SAL">
+													<vp:VpId Value="KW5qi0WGAqACZw4d"/>
+													<vp:ModelType Value="BPLane"/>
+													<vp:ParentRef Idref="BP01_BP03_BP07_BP63"/>
+													<vp:ModelProperties>
+														<vp:StringProperty Name="pmCreateDateTime" Value="1798808434324"/>
+														<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+														<vp:StringProperty Name="userID" Value="BP02"/>
+														<vp:StringProperty Name="userIDParent" Value="g0Wqi0WGAqACZw3r"/>
+														<vp:IntegerProperty Name="userIDLastNumericValue" Value="13"/>
+													</vp:ModelProperties>
+													<vp:Children>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP02_BP01" name="پایان">
+															<vp:VpId Value="8s5mi0WGAqACZyKC"/>
+															<vp:ModelType Value="BPEndEvent"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP02"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798809482063"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+																<vp:StringProperty Name="userID" Value="BP01"/>
+																<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+															</vp:ModelProperties>
+														</vp:Model>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP02_BP02" name="آیا شروط مشتری پذیرفته شد؟">
+															<vp:VpId Value="XjJui0WGAqACZySX"/>
+															<vp:ModelType Value="BPGateway"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP02"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798810520698"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+																<vp:StringProperty Name="userID" Value="BP02"/>
+																<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+																<vp:ModelProperty Name="gatewayType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP02_BP03" name="بررسی شروط مشتری">
+															<vp:VpId Value="xDdui0WGAqACZySp"/>
+															<vp:ModelType Value="BPTask"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP02"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798810561571"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+																<vp:StringProperty Name="userID" Value="BP03"/>
+																<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+																<vp:ModelProperty Name="taskType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP02_BP04" name="بررسی پیش‌فاکتور">
+															<vp:VpId Value="oGKei0WGAqACZyTK"/>
+															<vp:ModelType Value="BPTask"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP02"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798810715653"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+																<vp:StringProperty Name="userID" Value="BP04"/>
+																<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+																<vp:ModelProperty Name="taskType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP02_BP05" name="آیا پیش فاکتور تایید است؟">
+															<vp:VpId Value="JF.ei0WGAqACZyTc"/>
+															<vp:ModelType Value="BPGateway"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP02"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798810761764"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+																<vp:StringProperty Name="userID" Value="BP05"/>
+																<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+																<vp:ModelProperty Name="gatewayType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP02_BP09" name="تهیه و ارسال گزارش به بازاریابی">
+															<vp:VpId Value="koghi0WGAqACZyZH"/>
+															<vp:ModelType Value="BPTask"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP02"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798811423049"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+																<vp:StringProperty Name="userID" Value="BP09"/>
+																<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+																<vp:ModelProperty Name="taskType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+													</vp:Children>
+												</vp:Model>
+												<vp:Model id="BP01_BP03_BP07_BP63_BP03" name="FAA / Manager - FAA">
+													<vp:VpId Value="m6dqi0WGAqACZw4v"/>
+													<vp:ModelType Value="BPLane"/>
+													<vp:ParentRef Idref="BP01_BP03_BP07_BP63"/>
+													<vp:ModelProperties>
+														<vp:StringProperty Name="pmCreateDateTime" Value="1798808462809"/>
+														<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+														<vp:StringProperty Name="userID" Value="BP03"/>
+														<vp:StringProperty Name="userIDParent" Value="g0Wqi0WGAqACZw3r"/>
+														<vp:IntegerProperty Name="userIDLastNumericValue" Value="16"/>
+													</vp:ModelProperties>
+													<vp:Children>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP03_BP10" name="اعتبارسنجی مشتری">
+															<vp:VpId Value="X7rRi0WGAqACZydb"/>
+															<vp:ModelType Value="BPTask"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP03"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798811901434"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+																<vp:StringProperty Name="userID" Value="BP10"/>
+																<vp:StringProperty Name="userIDParent" Value="m6dqi0WGAqACZw4v"/>
+																<vp:ModelProperty Name="taskType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP03_BP11" name="آیا اعتبار مشتری تایید است؟">
+															<vp:VpId Value="t8_Ri0WGAqACZydt"/>
+															<vp:ModelType Value="BPGateway"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP03"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798811939821"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+																<vp:StringProperty Name="userID" Value="BP11"/>
+																<vp:StringProperty Name="userIDParent" Value="m6dqi0WGAqACZw4v"/>
+																<vp:ModelProperty Name="gatewayType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP03_BP15" name="CRM صدور فاکتور و ثبت">
+															<vp:VpId Value="sJMFi0WGAqACZylC"/>
+															<vp:ModelType Value="BPTask"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP03"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798813305101"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+																<vp:StringProperty Name="userID" Value="BP15"/>
+																<vp:StringProperty Name="userIDParent" Value="m6dqi0WGAqACZw4v"/>
+																<vp:ModelProperty Name="taskType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+													</vp:Children>
+												</vp:Model>
+												<vp:Model id="BP01_BP03_BP07_BP63_BP04" name="PAO / Manager - PAO">
+													<vp:VpId Value="_5wai0WGAqACZw5J"/>
+													<vp:ModelType Value="BPLane"/>
+													<vp:ParentRef Idref="BP01_BP03_BP07_BP63"/>
+													<vp:ModelProperties>
+														<vp:StringProperty Name="pmCreateDateTime" Value="1798808549887"/>
+														<vp:StringProperty Name="pmLastModified" Value="1798817651044"/>
+														<vp:StringProperty Name="userID" Value="BP04"/>
+														<vp:StringProperty Name="userIDParent" Value="g0Wqi0WGAqACZw3r"/>
+														<vp:IntegerProperty Name="userIDLastNumericValue" Value="11"/>
+													</vp:ModelProperties>
+													<vp:Children>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP04_BP01" name="گزارش زمانبندی ارسال سفارش">
+															<vp:VpId Value="2P4pi0WGAqACZyhL"/>
+															<vp:ModelType Value="BPTask"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP04"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798812499739"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+																<vp:StringProperty Name="userID" Value="BP01"/>
+																<vp:StringProperty Name="userIDParent" Value="_5wai0WGAqACZw5J"/>
+																<vp:ModelProperty Name="taskType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP04_BP02" name="">
+															<vp:VpId Value="Gw2Zi0WGAqACZyh5"/>
+															<vp:ModelType Value="BPGateway"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP04"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798812840152"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+																<vp:StringProperty Name="userID" Value="BP02"/>
+																<vp:StringProperty Name="userIDParent" Value="_5wai0WGAqACZw5J"/>
+																<vp:ModelProperty Name="gatewayType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP04_BP08" name="فرآیند خروج از انبار محصول نهایی">
+															<vp:VpId Value="VPL5i0WGAqACZykF"/>
+															<vp:ModelType Value="BPTask"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP04"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798813208362"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+																<vp:StringProperty Name="userID" Value="BP08"/>
+																<vp:StringProperty Name="userIDParent" Value="_5wai0WGAqACZw5J"/>
+																<vp:ModelProperty Name="taskType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+														<vp:Model id="BP01_BP03_BP07_BP63_BP04_BP06" name="برنامه تولید">
+															<vp:VpId Value="XpW5i0WGAqACZyjf"/>
+															<vp:ModelType Value="BPTask"/>
+															<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP04"/>
+															<vp:ModelProperties>
+																<vp:StringProperty Name="pmCreateDateTime" Value="1798813100410"/>
+																<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+																<vp:StringProperty Name="userID" Value="BP06"/>
+																<vp:StringProperty Name="userIDParent" Value="_5wai0WGAqACZw5J"/>
+																<vp:ModelProperty Name="taskType"/>
+															</vp:ModelProperties>
+														</vp:Model>
+													</vp:Children>
+												</vp:Model>
+											</vp:Children>
+										</vp:Model>
+									</vp:Children>
+								</vp:Model>
+							</vp:ModelRef>
+						</vp:ModelRefProperty>
+						<vp:StringArrayProperty Name="customizedSortDiagramElementIds">
+							<vp:Values>
+								<vp:Value Value="ID_22337510_2264_2606_0052_000231600001"/>
+								<vp:Value Value="ID_71177510_2264_2606_0052_000231600062"/>
+							</vp:Values>
+						</vp:StringArrayProperty>
+						<vp:ModelRefProperty Name="_parentProcessModel">
+							<vp:ModelRef Id="BP01_BP03_BP07" ModelType="BPSubProcess" Name="فرآیند صدور فاکتور داخلی"/>
+						</vp:ModelRefProperty>
+					</vp:DiagramProperties>
+				</vp:DiagramExtension>
+				<vp:DiagramElementExtension Idref="ID_22337510_2264_2606_0052_000231600001">
+					<vp:DiagramInfoItems>
+						<vp:DiagramInfoItem Id="of4qi0WGAqACZw3h" Name="Name" Value="${nickname}"/>
+						<vp:DiagramInfoItem Id="of4qi0WGAqACZw3i" Name="Description" Value="فرآیند صدور فاکتور داخلی"/>
+						<vp:DiagramInfoItem Id="QUkqi0WGAqACZw3j" Name="Date" Value="1405/10/09"/>
+						<vp:DiagramInfoItem Id="y7kqi0WGAqACZw3k" Name="Version" Value="02"/>
+					</vp:DiagramInfoItems>
+					<vp:VpId Value="rv4qi0WGAqACZw3g"/>
+					<vp:ShapeType Value="DiagramInfo"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="52"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:StringProperty Name="creatorDiagramType" Value="BusinessProcessDiagram"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="116" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="7" Visible="false" Width="221" X="30" Y="6"/>
+					<vp:FillColor Color1="8048629" Style="1" Transparency="100" Type="1"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_32337510_2264_2606_0052_000231600002">
+					<vp:VpId Value="_5wai0WGAqACZw5I"/>
+					<vp:ShapeType Value="BPLane"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="42"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:StringArrayProperty Name="customizedSortDiagramElementIds">
+							<vp:Values>
+								<vp:Value Value="ID_61737510_2264_2606_0052_000231600013"/>
+								<vp:Value Value="ID_06737510_2264_2606_0052_000231600012"/>
+								<vp:Value Value="ID_43677510_2264_2606_0052_000231600053"/>
+								<vp:Value Value="ID_07677510_2264_2606_0052_000231600054"/>
+								<vp:Value Value="ID_44177510_2264_2606_0052_000231600056"/>
+								<vp:Value Value="ID_37337510_2264_2606_0052_000231600007"/>
+								<vp:Value Value="ID_06177510_2264_2606_0052_000231600060"/>
+								<vp:Value Value="ID_70737510_2264_2606_0052_000231600010"/>
+								<vp:Value Value="ID_74177510_2264_2606_0052_000231600057"/>
+							</vp:Values>
+						</vp:StringArrayProperty>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="50"/>
+						<vp:IntegerProperty Name="idY" Value="662"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="158" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="8" Visible="true" Width="20" X="0" Y="0"/>
+					<vp:FillColor Color1="-863256115" Color2="-856623111" Style="4" Transparency="20" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_56337510_2264_2606_0052_000231600003">
+					<vp:VpId Value="m6dqi0WGAqACZw4u"/>
+					<vp:ShapeType Value="BPLane"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="44"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:StringArrayProperty Name="customizedSortDiagramElementIds">
+							<vp:Values>
+								<vp:Value Value="ID_27737510_2264_2606_0052_000231600015"/>
+								<vp:Value Value="ID_75737510_2264_2606_0052_000231600014"/>
+								<vp:Value Value="ID_26677510_2264_2606_0052_000231600050"/>
+								<vp:Value Value="ID_21677510_2264_2606_0052_000231600051"/>
+								<vp:Value Value="ID_25677510_2264_2606_0052_000231600052"/>
+								<vp:Value Value="ID_33337510_2264_2606_0052_000231600006"/>
+								<vp:Value Value="ID_76177510_2264_2606_0052_000231600061"/>
+							</vp:Values>
+						</vp:StringArrayProperty>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="50"/>
+						<vp:IntegerProperty Name="idY" Value="512"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="150" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="8" Visible="true" Width="20" X="0" Y="0"/>
+					<vp:FillColor Color1="-863256115" Color2="-856623111" Style="4" Transparency="20" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_61337510_2264_2606_0052_000231600004">
+					<vp:VpId Value="KW5qi0WGAqACZw4c"/>
+					<vp:ShapeType Value="BPLane"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="46"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:StringArrayProperty Name="customizedSortDiagramElementIds">
+							<vp:Values>
+								<vp:Value Value="ID_42477510_2264_2606_0052_000231600027"/>
+								<vp:Value Value="ID_55077510_2264_2606_0052_000231600023"/>
+								<vp:Value Value="ID_31077510_2264_2606_0052_000231600022"/>
+								<vp:Value Value="ID_36077510_2264_2606_0052_000231600021"/>
+								<vp:Value Value="ID_52077510_2264_2606_0052_000231600020"/>
+								<vp:Value Value="ID_54277510_2264_2606_0052_000231600036"/>
+								<vp:Value Value="ID_12277510_2264_2606_0052_000231600037"/>
+								<vp:Value Value="ID_53277510_2264_2606_0052_000231600043"/>
+								<vp:Value Value="ID_10077510_2264_2606_0052_000231600016"/>
+								<vp:Value Value="ID_57277510_2264_2606_0052_000231600044"/>
+								<vp:Value Value="ID_50677510_2264_2606_0052_000231600045"/>
+								<vp:Value Value="ID_14677510_2264_2606_0052_000231600046"/>
+								<vp:Value Value="ID_62677510_2264_2606_0052_000231600047"/>
+							</vp:Values>
+						</vp:StringArrayProperty>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="50"/>
+						<vp:IntegerProperty Name="idY" Value="315"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="197" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="8" Visible="true" Width="20" X="0" Y="0"/>
+					<vp:FillColor Color1="-863256115" Color2="-856623111" Style="4" Transparency="20" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_25337510_2264_2606_0052_000231600005">
+					<vp:VpId Value="CMWqi0WGAqACZw3u"/>
+					<vp:ShapeType Value="BPLane"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="48"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:StringArrayProperty Name="customizedSortDiagramElementIds">
+							<vp:Values>
+								<vp:Value Value="ID_21477510_2264_2606_0052_000231600031"/>
+								<vp:Value Value="ID_26477510_2264_2606_0052_000231600030"/>
+								<vp:Value Value="ID_70477510_2264_2606_0052_000231600026"/>
+								<vp:Value Value="ID_37077510_2264_2606_0052_000231600025"/>
+								<vp:Value Value="ID_53077510_2264_2606_0052_000231600024"/>
+								<vp:Value Value="ID_54077510_2264_2606_0052_000231600017"/>
+								<vp:Value Value="ID_25477510_2264_2606_0052_000231600032"/>
+								<vp:Value Value="ID_23477510_2264_2606_0052_000231600033"/>
+								<vp:Value Value="ID_67477510_2264_2606_0052_000231600034"/>
+								<vp:Value Value="ID_60277510_2264_2606_0052_000231600035"/>
+								<vp:Value Value="ID_56277510_2264_2606_0052_000231600040"/>
+								<vp:Value Value="ID_11277510_2264_2606_0052_000231600041"/>
+								<vp:Value Value="ID_55277510_2264_2606_0052_000231600042"/>
+								<vp:Value Value="ID_34737510_2264_2606_0052_000231600011"/>
+								<vp:Value Value="ID_20177510_2264_2606_0052_000231600055"/>
+							</vp:Values>
+						</vp:StringArrayProperty>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="50"/>
+						<vp:IntegerProperty Name="idY" Value="130"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="185" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="8" Visible="true" Width="20" X="0" Y="0"/>
+					<vp:FillColor Color1="-863256115" Color2="-856623111" Style="4" Transparency="20" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_33337510_2264_2606_0052_000231600006">
+					<vp:VpId Value="sJMFi0WGAqACZylB"/>
+					<vp:ShapeType Value="BPTask"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="2"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="573"/>
+						<vp:IntegerProperty Name="idY" Value="596"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="40" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="138" X="20" Y="0"/>
+					<vp:FillColor Color1="-14336" Color2="-1" Style="8" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_37337510_2264_2606_0052_000231600007">
+					<vp:VpId Value="VPL5i0WGAqACZykE"/>
+					<vp:ShapeType Value="BPTask"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="4"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="555"/>
+						<vp:IntegerProperty Name="idY" Value="682"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="40" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="174" X="20" Y="0"/>
+					<vp:FillColor Color1="-14336" Color2="-1" Style="8" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_70737510_2264_2606_0052_000231600010">
+					<vp:VpId Value="XpW5i0WGAqACZyje"/>
+					<vp:ShapeType Value="BPTask"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="6"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="338"/>
+						<vp:IntegerProperty Name="idY" Value="682"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="40" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="65" X="20" Y="0"/>
+					<vp:FillColor Color1="-14336" Color2="-1" Style="8" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_34737510_2264_2606_0052_000231600011">
+					<vp:VpId Value="b4w5i0WGAqACZyih"/>
+					<vp:ShapeType Value="BPTask"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="8"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="658"/>
+						<vp:IntegerProperty Name="idY" Value="253"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="40" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="116" X="20" Y="0"/>
+					<vp:FillColor Color1="-14336" Color2="-1" Style="8" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_06737510_2264_2606_0052_000231600012">
+					<vp:VpId Value="Gw2Zi0WGAqACZyh4"/>
+					<vp:ShapeType Value="BPGateway"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="10"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="0cpPlct" Value="10"/>
+						<vp:IntegerProperty Name="idX" Value="360"/>
+						<vp:IntegerProperty Name="idY" Value="761"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="370" Y="801"/>
+					<vp:FillColor Color1="-1" Color2="-26322" Style="16" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_61737510_2264_2606_0052_000231600013">
+					<vp:VpId Value="2P4pi0WGAqACZyhK"/>
+					<vp:ShapeType Value="BPTask"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="12"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="91"/>
+						<vp:IntegerProperty Name="idY" Value="721"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="40" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="158" X="20" Y="0"/>
+					<vp:FillColor Color1="-14336" Color2="-1" Style="8" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_75737510_2264_2606_0052_000231600014">
+					<vp:VpId Value="t8_Ri0WGAqACZyds"/>
+					<vp:ShapeType Value="BPGateway"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="14"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="0cpPlct" Value="10"/>
+						<vp:IntegerProperty Name="idX" Value="510"/>
+						<vp:IntegerProperty Name="idY" Value="556"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="16" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="134" X="384" Y="550"/>
+					<vp:FillColor Color1="-1" Color2="-26322" Style="16" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_27737510_2264_2606_0052_000231600015">
+					<vp:VpId Value="X7rRi0WGAqACZyda"/>
+					<vp:ShapeType Value="BPTask"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="16"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="119"/>
+						<vp:IntegerProperty Name="idY" Value="556"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="40" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="103" X="20" Y="0"/>
+					<vp:FillColor Color1="-14336" Color2="-1" Style="8" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_10077510_2264_2606_0052_000231600016">
+					<vp:VpId Value="Eoghi0WGAqACZyZG"/>
+					<vp:ShapeType Value="BPTask"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="18"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="269"/>
+						<vp:IntegerProperty Name="idY" Value="452"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="40" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="166" X="20" Y="0"/>
+					<vp:FillColor Color1="-14336" Color2="-1" Style="8" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_54077510_2264_2606_0052_000231600017">
+					<vp:VpId Value="i_g.i0WGAqACZyT5"/>
+					<vp:ShapeType Value="BPTask"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="20"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="454"/>
+						<vp:IntegerProperty Name="idY" Value="253"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="40" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="133" X="20" Y="0"/>
+					<vp:FillColor Color1="-14336" Color2="-1" Style="8" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_52077510_2264_2606_0052_000231600020">
+					<vp:VpId Value="JF.ei0WGAqACZyTb"/>
+					<vp:ShapeType Value="BPGateway"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="22"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="0cpPlct" Value="10"/>
+						<vp:IntegerProperty Name="idX" Value="510"/>
+						<vp:IntegerProperty Name="idY" Value="363"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="16" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="123" X="394" Y="356"/>
+					<vp:FillColor Color1="-1" Color2="-26322" Style="16" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_36077510_2264_2606_0052_000231600021">
+					<vp:VpId Value="oGKei0WGAqACZyTJ"/>
+					<vp:ShapeType Value="BPTask"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="24"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="594"/>
+						<vp:IntegerProperty Name="idY" Value="363"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="40" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="96" X="20" Y="0"/>
+					<vp:FillColor Color1="-14336" Color2="-1" Style="8" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_31077510_2264_2606_0052_000231600022">
+					<vp:VpId Value="xDdui0WGAqACZySo"/>
+					<vp:ShapeType Value="BPTask"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="26"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="126"/>
+						<vp:IntegerProperty Name="idY" Value="363"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="40" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="112" X="20" Y="0"/>
+					<vp:FillColor Color1="-14336" Color2="-1" Style="8" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_55077510_2264_2606_0052_000231600023">
+					<vp:VpId Value="XjJui0WGAqACZySW"/>
+					<vp:ShapeType Value="BPGateway"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="28"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="0cpPlct" Value="10"/>
+						<vp:IntegerProperty Name="idX" Value="172"/>
+						<vp:IntegerProperty Name="idY" Value="452"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="16" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="139" X="122" Y="492"/>
+					<vp:FillColor Color1="-1" Color2="-26322" Style="16" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_53077510_2264_2606_0052_000231600024">
+					<vp:VpId Value="Dxmui0WGAqACZyR8"/>
+					<vp:ShapeType Value="BPGateway"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="30"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="0cpPlct" Value="10"/>
+						<vp:IntegerProperty Name="idX" Value="313"/>
+						<vp:IntegerProperty Name="idY" Value="253"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="16" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="103" X="282" Y="293"/>
+					<vp:FillColor Color1="-1" Color2="-26322" Style="16" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_37077510_2264_2606_0052_000231600025">
+					<vp:VpId Value="wYiui0WGAqACZyRu"/>
+					<vp:ShapeType Value="BPTask"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="32"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="666"/>
+						<vp:IntegerProperty Name="idY" Value="146"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="40" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="91" X="20" Y="0"/>
+					<vp:FillColor Color1="-14336" Color2="-1" Style="8" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_70477510_2264_2606_0052_000231600026">
+					<vp:VpId Value="Y4Yui0WGAqACZyRZ"/>
+					<vp:ShapeType Value="BPTask"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="34"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="476"/>
+						<vp:IntegerProperty Name="idY" Value="146"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="40" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="88" X="20" Y="0"/>
+					<vp:FillColor Color1="-14336" Color2="-1" Style="8" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_42477510_2264_2606_0052_000231600027">
+					<vp:VpId Value="8s5mi0WGAqACZyKB"/>
+					<vp:ShapeType Value="BPEndEvent"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="36"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="0cpPlct" Value="10"/>
+						<vp:IntegerProperty Name="idX" Value="642"/>
+						<vp:IntegerProperty Name="idY" Value="462"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="19" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="42" X="631" Y="443"/>
+					<vp:FillColor Color1="-856327558" Color2="-857257912" Style="12" Transparency="20" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_26477510_2264_2606_0052_000231600030">
+					<vp:VpId Value="irumi0WGAqACZyJv"/>
+					<vp:ShapeType Value="BPTask"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="38"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="220"/>
+						<vp:IntegerProperty Name="idY" Value="146"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="40" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="154" X="20" Y="0"/>
+					<vp:FillColor Color1="-14336" Color2="-1" Style="8" Transparency="0" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_21477510_2264_2606_0052_000231600031">
+					<vp:VpId Value="1WOmi0WGAqACZyJp"/>
+					<vp:ShapeType Value="BPStartEvent"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="40"/>
+						<vp:ColorProperty Name="background" Value="-16744448"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="0cpPlct" Value="10"/>
+						<vp:IntegerProperty Name="idX" Value="118"/>
+						<vp:IntegerProperty Name="idY" Value="156"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="19" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="49" X="103" Y="180"/>
+					<vp:FillColor Color1="-872382464" Color2="-872349952" Style="12" Transparency="20" Type="2"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_25477510_2264_2606_0052_000231600032">
+					<vp:VpId Value="O4O.i0WGAqACZyUp"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="54"/>
+						<vp:IntegerProperty Name="x" Value="88"/>
+						<vp:IntegerProperty Name="y" Value="116"/>
+						<vp:IntegerProperty Name="width" Value="181"/>
+						<vp:IntegerProperty Name="height" Value="100"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="168" Y="165"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_23477510_2264_2606_0052_000231600033">
+					<vp:VpId Value="kfu.i0WGAqACZyU3"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="56"/>
+						<vp:IntegerProperty Name="x" Value="344"/>
+						<vp:IntegerProperty Name="y" Value="116"/>
+						<vp:IntegerProperty Name="width" Value="181"/>
+						<vp:IntegerProperty Name="height" Value="100"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="424" Y="165"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_67477510_2264_2606_0052_000231600034">
+					<vp:VpId Value="a5..i0WGAqACZyVH"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="58"/>
+						<vp:IntegerProperty Name="x" Value="534"/>
+						<vp:IntegerProperty Name="y" Value="116"/>
+						<vp:IntegerProperty Name="width" Value="181"/>
+						<vp:IntegerProperty Name="height" Value="100"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="615" Y="178"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_60277510_2264_2606_0052_000231600035">
+					<vp:VpId Value="aUR.i0WGAqACZyVX"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="60"/>
+						<vp:IntegerProperty Name="x" Value="602"/>
+						<vp:IntegerProperty Name="y" Value="136"/>
+						<vp:IntegerProperty Name="width" Value="193"/>
+						<vp:IntegerProperty Name="height" Value="276"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="667" Y="230"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_54277510_2264_2606_0052_000231600036">
+					<vp:VpId Value="eLJ.i0WGAqACZyVl"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="62"/>
+						<vp:IntegerProperty Name="x" Value="500"/>
+						<vp:IntegerProperty Name="y" Value="333"/>
+						<vp:IntegerProperty Name="width" Value="143"/>
+						<vp:IntegerProperty Name="height" Value="100"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="551" Y="382"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_12277510_2264_2606_0052_000231600037">
+					<vp:VpId Value="KnoBi0WGAqACZyWf"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="64"/>
+						<vp:IntegerProperty Name="x" Value="480"/>
+						<vp:IntegerProperty Name="y" Value="243"/>
+						<vp:IntegerProperty Name="width" Value="100"/>
+						<vp:IntegerProperty Name="height" Value="170"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="16" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="35" X="533" Y="330"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_56277510_2264_2606_0052_000231600040">
+					<vp:VpId Value="4_yBi0WGAqACZyXN"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="66"/>
+						<vp:IntegerProperty Name="x" Value="303"/>
+						<vp:IntegerProperty Name="y" Value="223"/>
+						<vp:IntegerProperty Name="width" Value="200"/>
+						<vp:IntegerProperty Name="height" Value="100"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="384" Y="274"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_11277510_2264_2606_0052_000231600041">
+					<vp:VpId Value="T0uBi0WGAqACZyXb"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="68"/>
+						<vp:IntegerProperty Name="x" Value="142"/>
+						<vp:IntegerProperty Name="y" Value="223"/>
+						<vp:IntegerProperty Name="width" Value="220"/>
+						<vp:IntegerProperty Name="height" Value="189"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="16" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="35" X="236" Y="255"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_55277510_2264_2606_0052_000231600042">
+					<vp:VpId Value="OitBi0WGAqACZyYH"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="70"/>
+						<vp:IntegerProperty Name="x" Value="283"/>
+						<vp:IntegerProperty Name="y" Value="136"/>
+						<vp:IntegerProperty Name="width" Value="488"/>
+						<vp:IntegerProperty Name="height" Value="167"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="16" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="32" X="341" Y="222"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_53277510_2264_2606_0052_000231600043">
+					<vp:VpId Value="zCnBi0WGAqACZyYp"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="72"/>
+						<vp:IntegerProperty Name="x" Value="142"/>
+						<vp:IntegerProperty Name="y" Value="353"/>
+						<vp:IntegerProperty Name="width" Value="100"/>
+						<vp:IntegerProperty Name="height" Value="149"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="183" Y="419"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_57277510_2264_2606_0052_000231600044">
+					<vp:VpId Value="faBhi0WGAqACZyaB"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="74"/>
+						<vp:IntegerProperty Name="x" Value="162"/>
+						<vp:IntegerProperty Name="y" Value="422"/>
+						<vp:IntegerProperty Name="width" Value="156"/>
+						<vp:IntegerProperty Name="height" Value="100"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="16" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="35" X="211" Y="453"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_50677510_2264_2606_0052_000231600045">
+					<vp:VpId Value="di8Ri0WGAqACZyb3"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="76"/>
+						<vp:IntegerProperty Name="x" Value="63"/>
+						<vp:IntegerProperty Name="y" Value="136"/>
+						<vp:IntegerProperty Name="width" Value="687"/>
+						<vp:IntegerProperty Name="height" Value="386"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="16" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="32" X="122" Y="452"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_14677510_2264_2606_0052_000231600046">
+					<vp:VpId Value="IMDRi0WGAqACZydR"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="78"/>
+						<vp:IntegerProperty Name="x" Value="405"/>
+						<vp:IntegerProperty Name="y" Value="422"/>
+						<vp:IntegerProperty Name="width" Value="287"/>
+						<vp:IntegerProperty Name="height" Value="100"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="537" Y="471"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_62677510_2264_2606_0052_000231600047">
+					<vp:VpId Value="3Tkxi0WGAqACZyeT"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="80"/>
+						<vp:IntegerProperty Name="x" Value="130"/>
+						<vp:IntegerProperty Name="y" Value="333"/>
+						<vp:IntegerProperty Name="width" Value="429"/>
+						<vp:IntegerProperty Name="height" Value="272"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="16" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="32" X="452" Y="395"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_26677510_2264_2606_0052_000231600050">
+					<vp:VpId Value="f2qxi0WGAqACZye9"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="82"/>
+						<vp:IntegerProperty Name="x" Value="192"/>
+						<vp:IntegerProperty Name="y" Value="526"/>
+						<vp:IntegerProperty Name="width" Value="367"/>
+						<vp:IntegerProperty Name="height" Value="100"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="368" Y="575"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_21677510_2264_2606_0052_000231600051">
+					<vp:VpId Value="VKrxi0WGAqACZygh"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="84"/>
+						<vp:IntegerProperty Name="x" Value="480"/>
+						<vp:IntegerProperty Name="y" Value="353"/>
+						<vp:IntegerProperty Name="width" Value="100"/>
+						<vp:IntegerProperty Name="height" Value="253"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="16" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="35" X="535" Y="531"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_25677510_2264_2606_0052_000231600052">
+					<vp:VpId Value="qyWpi0WGAqACZyhl"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="86"/>
+						<vp:IntegerProperty Name="x" Value="130"/>
+						<vp:IntegerProperty Name="y" Value="546"/>
+						<vp:IntegerProperty Name="width" Value="450"/>
+						<vp:IntegerProperty Name="height" Value="224"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="16" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="32" X="495" Y="607"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_43677510_2264_2606_0052_000231600053">
+					<vp:VpId Value="IcLZi0WGAqACZyiR"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="88"/>
+						<vp:IntegerProperty Name="x" Value="130"/>
+						<vp:IntegerProperty Name="y" Value="711"/>
+						<vp:IntegerProperty Name="width" Value="279"/>
+						<vp:IntegerProperty Name="height" Value="120"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="269" Y="801"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_07677510_2264_2606_0052_000231600054">
+					<vp:VpId Value="O0w5i0WGAqACZyip"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="90"/>
+						<vp:IntegerProperty Name="x" Value="350"/>
+						<vp:IntegerProperty Name="y" Value="243"/>
+						<vp:IntegerProperty Name="width" Value="468"/>
+						<vp:IntegerProperty Name="height" Value="588"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="690" Y="801"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_20177510_2264_2606_0052_000231600055">
+					<vp:VpId Value="cbi5i0WGAqACZyjK"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="92"/>
+						<vp:IntegerProperty Name="x" Value="611"/>
+						<vp:IntegerProperty Name="y" Value="243"/>
+						<vp:IntegerProperty Name="width" Value="165"/>
+						<vp:IntegerProperty Name="height" Value="279"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="717" Y="506"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_44177510_2264_2606_0052_000231600056">
+					<vp:VpId Value="DlW5i0WGAqACZyjm"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="94"/>
+						<vp:IntegerProperty Name="x" Value="330"/>
+						<vp:IntegerProperty Name="y" Value="672"/>
+						<vp:IntegerProperty Name="width" Value="100"/>
+						<vp:IntegerProperty Name="height" Value="139"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="380" Y="776"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_74177510_2264_2606_0052_000231600057">
+					<vp:VpId Value="zAr5i0WGAqACZykM"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="96"/>
+						<vp:IntegerProperty Name="x" Value="398"/>
+						<vp:IntegerProperty Name="y" Value="677"/>
+						<vp:IntegerProperty Name="width" Value="181"/>
+						<vp:IntegerProperty Name="height" Value="50"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="478" Y="701"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_06177510_2264_2606_0052_000231600060">
+					<vp:VpId Value="4FMFi0WGAqACZylJ"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="98"/>
+						<vp:IntegerProperty Name="x" Value="602"/>
+						<vp:IntegerProperty Name="y" Value="586"/>
+						<vp:IntegerProperty Name="width" Value="100"/>
+						<vp:IntegerProperty Name="height" Value="145"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="641" Y="659"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_76177510_2264_2606_0052_000231600061">
+					<vp:VpId Value="Vo.Fi0WGAqACZymL"/>
+					<vp:ShapeType Value="BPSequenceFlow"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="100"/>
+						<vp:IntegerProperty Name="x" Value="602"/>
+						<vp:IntegerProperty Name="y" Value="431"/>
+						<vp:IntegerProperty Name="width" Value="100"/>
+						<vp:IntegerProperty Name="height" Value="214"/>
+						<vp:ColorProperty Name="background" Value="-16777216"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
+						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
+						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
+						<vp:IntegerProperty Name="toConnectType" Value="0"/>
+						<vp:BooleanProperty Name="useFromShapeCenter" Value="true"/>
+						<vp:BooleanProperty Name="useToShapeCenter" Value="true"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="12" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="643" Y="519"/>
+					<vp:ConnectorStyle Value="3"/>
+				</vp:DiagramElementExtension>
+				<vp:DiagramElementExtension Idref="ID_71177510_2264_2606_0052_000231600062">
+					<vp:VpId Value="g0Wqi0WGAqACZw3q"/>
+					<vp:ShapeType Value="BPPool"/>
+					<vp:DiagramElementProperties>
+						<vp:IntegerProperty Name="zOrder" Value="50"/>
+						<vp:ModelRefProperty Name="metaModelElement">
+							<vp:ModelRef Id="BP01_BP03_BP07_BP63" ModelType="BPPool" Name="Fartak"/>
+						</vp:ModelRefProperty>
+						<vp:IntegerProperty Name="x" Value="30"/>
+						<vp:IntegerProperty Name="y" Value="130"/>
+						<vp:IntegerProperty Name="width" Value="804"/>
+						<vp:IntegerProperty Name="height" Value="690"/>
+						<vp:ColorProperty Name="background" Value="-8728587"/>
+						<vp:ColorProperty Name="foreground" Value="-16777216"/>
+						<vp:StringArrayProperty Name="customizedSortDiagramElementIds">
+							<vp:Values>
+								<vp:Value Value="ID_25337510_2264_2606_0052_000231600005"/>
+								<vp:Value Value="ID_61337510_2264_2606_0052_000231600004"/>
+								<vp:Value Value="ID_56337510_2264_2606_0052_000231600003"/>
+								<vp:Value Value="ID_32337510_2264_2606_0052_000231600002"/>
+							</vp:Values>
+						</vp:StringArrayProperty>
+						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="40"/>
+						<vp:IntegerProperty Name="parentConnectorLineLength" Value="10"/>
+						<vp:BooleanProperty Name="connectToPoint" Value="true"/>
+						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
+						<vp:BooleanProperty Name="coverConnector" Value="false"/>
+						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
+						<vp:IntegerProperty Name="idX" Value="30"/>
+						<vp:IntegerProperty Name="idY" Value="130"/>
+					</vp:DiagramElementProperties>
+					<vp:ElementFont Color="-16777216" Name="Dialog" Size="14" Style="1"/>
+					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="1.0">
+						<vp:Stroke/>
+					</vp:Line>
+					<vp:Caption Height="690" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="8" Visible="true" Width="20" X="0" Y="0"/>
+					<vp:FillColor Color1="-863256115" Color2="-856623111" Style="4" Transparency="20" Type="2"/>
+				</vp:DiagramElementExtension>
+			</vp:Extensions>
+		</extensionElements>
+		<participant id="BP01_BP03_BP07_BP63" name="Fartak" processRef="process-BP01_BP03_BP07_BP63">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="g0Wqi0WGAqACZw3r"/>
+						<vp:ModelType Value="BPPool"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798808380097"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP63"/>
+							<vp:StringProperty Name="userIDParent" Value="DJ1vM0WGAqACZyF2"/>
+							<vp:IntegerProperty Name="userIDLastNumericValue" Value="4"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</participant>
+	</collaboration>
+	<process id="_1" isExecutable="false" name="SAL-GN-PRS-001">
+		<documentation textFormat="text/html">&lt;html&gt;&#13;&#10;  &lt;head&gt;&#13;&#10;    &lt;style type=&quot;text/css&quot;&gt;&#10;      &lt;!--&#10;        body { color: #000000; font-family: Dialog; font-size: 12px }&#10;      --&gt;&#10;    &lt;/style&gt;&#13;&#10;    &#13;&#10;  &lt;/head&gt;&#13;&#10;  &lt;body&gt;&#13;&#10;    &lt;p&gt;&#13;&#10;      &#13;&#10;    &lt;/p&gt;&#13;&#10;  &lt;/body&gt;&#13;&#10;&lt;/html&gt;&#13;&#10;</documentation>
+		<extensionElements>
+			<vp:Extensions>
+				<vp:Children/>
+			</vp:Extensions>
+		</extensionElements>
+	</process>
+	<process id="process-BP01_BP03_BP07_BP63" isExecutable="false" name="Fartak">
+		<laneSet id="laneset-BP01_BP03_BP07_BP63">
+			<lane id="BP01_BP03_BP07_BP63_BP04" name="PAO / Manager - PAO">
+				<extensionElements>
+					<vp:Extensions>
+						<vp:ModelExtension>
+							<vp:VpId Value="_5wai0WGAqACZw5J"/>
+							<vp:ModelType Value="BPLane"/>
+							<vp:ParentRef Idref="BP01_BP03_BP07_BP63"/>
+							<vp:ModelProperties>
+								<vp:StringProperty Name="pmCreateDateTime" Value="1798808549887"/>
+								<vp:StringProperty Name="pmLastModified" Value="1798817651044"/>
+								<vp:StringProperty Name="userID" Value="BP04"/>
+								<vp:StringProperty Name="userIDParent" Value="g0Wqi0WGAqACZw3r"/>
+								<vp:IntegerProperty Name="userIDLastNumericValue" Value="11"/>
+							</vp:ModelProperties>
+						</vp:ModelExtension>
+					</vp:Extensions>
+				</extensionElements>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP04_BP01</flowNodeRef>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP04_BP02</flowNodeRef>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP04_BP08</flowNodeRef>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP04_BP06</flowNodeRef>
+			</lane>
+			<lane id="BP01_BP03_BP07_BP63_BP03" name="FAA / Manager - FAA">
+				<extensionElements>
+					<vp:Extensions>
+						<vp:ModelExtension>
+							<vp:VpId Value="m6dqi0WGAqACZw4v"/>
+							<vp:ModelType Value="BPLane"/>
+							<vp:ParentRef Idref="BP01_BP03_BP07_BP63"/>
+							<vp:ModelProperties>
+								<vp:StringProperty Name="pmCreateDateTime" Value="1798808462809"/>
+								<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+								<vp:StringProperty Name="userID" Value="BP03"/>
+								<vp:StringProperty Name="userIDParent" Value="g0Wqi0WGAqACZw3r"/>
+								<vp:IntegerProperty Name="userIDLastNumericValue" Value="16"/>
+							</vp:ModelProperties>
+						</vp:ModelExtension>
+					</vp:Extensions>
+				</extensionElements>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP03_BP10</flowNodeRef>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP03_BP11</flowNodeRef>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP03_BP15</flowNodeRef>
+			</lane>
+			<lane id="BP01_BP03_BP07_BP63_BP02" name="SAL / Manager - SAL">
+				<extensionElements>
+					<vp:Extensions>
+						<vp:ModelExtension>
+							<vp:VpId Value="KW5qi0WGAqACZw4d"/>
+							<vp:ModelType Value="BPLane"/>
+							<vp:ParentRef Idref="BP01_BP03_BP07_BP63"/>
+							<vp:ModelProperties>
+								<vp:StringProperty Name="pmCreateDateTime" Value="1798808434324"/>
+								<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+								<vp:StringProperty Name="userID" Value="BP02"/>
+								<vp:StringProperty Name="userIDParent" Value="g0Wqi0WGAqACZw3r"/>
+								<vp:IntegerProperty Name="userIDLastNumericValue" Value="13"/>
+							</vp:ModelProperties>
+						</vp:ModelExtension>
+					</vp:Extensions>
+				</extensionElements>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP02_BP01</flowNodeRef>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP02_BP02</flowNodeRef>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP02_BP03</flowNodeRef>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP02_BP04</flowNodeRef>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP02_BP05</flowNodeRef>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP02_BP09</flowNodeRef>
+			</lane>
+			<lane id="BP01_BP03_BP07_BP63_BP01" name="SAL / Expert - SR">
+				<extensionElements>
+					<vp:Extensions>
+						<vp:ModelExtension>
+							<vp:VpId Value="CMWqi0WGAqACZw3v"/>
+							<vp:ModelType Value="BPLane"/>
+							<vp:ParentRef Idref="BP01_BP03_BP07_BP63"/>
+							<vp:ModelProperties>
+								<vp:StringProperty Name="pmCreateDateTime" Value="1798808380176"/>
+								<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+								<vp:StringProperty Name="userID" Value="BP01"/>
+								<vp:StringProperty Name="userIDParent" Value="g0Wqi0WGAqACZw3r"/>
+								<vp:IntegerProperty Name="userIDLastNumericValue" Value="15"/>
+							</vp:ModelProperties>
+						</vp:ModelExtension>
+					</vp:Extensions>
+				</extensionElements>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP01_BP01</flowNodeRef>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP01_BP02</flowNodeRef>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP01_BP03</flowNodeRef>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP01_BP04</flowNodeRef>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP01_BP05</flowNodeRef>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP01_BP06</flowNodeRef>
+				<flowNodeRef>BP01_BP03_BP07_BP63_BP01_BP14</flowNodeRef>
+			</lane>
+		</laneSet>
+		<userTask completionQuantity="1" id="BP01_BP03_BP07_BP63_BP03_BP15" implementation="##unspecified" isForCompensation="false" name="CRM صدور فاکتور و ثبت" startQuantity="1">
+			<extensionElements>
+				<vp:bounds height="40" width="158" x="573" y="596"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="sJMFi0WGAqACZylC"/>
+						<vp:ModelType Value="BPTask"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP03"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798813305101"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP15"/>
+							<vp:StringProperty Name="userIDParent" Value="m6dqi0WGAqACZw4v"/>
+							<vp:ModelProperty Name="taskType">
+								<vp:Model id="ID_33177510_2264_2606_0052_000231600063" name="User">
+									<vp:VpId Value="_kyFi0WGAqACZylZ"/>
+									<vp:ModelType Value="BPUserTask"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798813332095"/>
+										<vp:ModelProperty Name="implementation">
+											<vp:Model id="ID_73177510_2264_2606_0052_000231600064" name="Implementation">
+												<vp:VpId Value="_kyFi0WGAqACZyla"/>
+												<vp:ModelType Value="BPImplOther"/>
+												<vp:ModelProperties>
+													<vp:StringProperty Name="pmCreateDateTime" Value="1798813332095"/>
+												</vp:ModelProperties>
+											</vp:Model>
+										</vp:ModelProperty>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP04_BP11</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP03_BP16</outgoing>
+		</userTask>
+		<manualTask completionQuantity="1" id="BP01_BP03_BP07_BP63_BP04_BP08" isForCompensation="false" name="فرآیند خروج از انبار محصول نهایی" startQuantity="1">
+			<extensionElements>
+				<vp:bounds height="40" width="194" x="555" y="682"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="VPL5i0WGAqACZykF"/>
+						<vp:ModelType Value="BPTask"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP04"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798813208362"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP08"/>
+							<vp:StringProperty Name="userIDParent" Value="_5wai0WGAqACZw5J"/>
+							<vp:ModelProperty Name="taskType">
+								<vp:Model id="ID_27177510_2264_2606_0052_000231600065" name="Manual">
+									<vp:VpId Value="V9P5i0WGAqACZykk"/>
+									<vp:ModelType Value="BPManualTask"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798813240298"/>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP04_BP09</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP04_BP11</outgoing>
+		</manualTask>
+		<userTask completionQuantity="1" id="BP01_BP03_BP07_BP63_BP04_BP06" implementation="##unspecified" isForCompensation="false" name="برنامه تولید" startQuantity="1">
+			<extensionElements>
+				<vp:bounds height="40" width="85" x="338" y="682"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="XpW5i0WGAqACZyjf"/>
+						<vp:ModelType Value="BPTask"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP04"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798813100410"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP06"/>
+							<vp:StringProperty Name="userIDParent" Value="_5wai0WGAqACZw5J"/>
+							<vp:ModelProperty Name="taskType">
+								<vp:Model id="ID_17177510_2264_2606_0052_000231600066" name="User">
+									<vp:VpId Value=".aB5i0WGAqACZyj2"/>
+									<vp:ModelType Value="BPUserTask"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798813123999"/>
+										<vp:ModelProperty Name="implementation">
+											<vp:Model id="ID_37177510_2264_2606_0052_000231600067" name="Implementation">
+												<vp:VpId Value=".aB5i0WGAqACZyj3"/>
+												<vp:ModelType Value="BPImplOther"/>
+												<vp:ModelProperties>
+													<vp:StringProperty Name="pmCreateDateTime" Value="1798813123999"/>
+												</vp:ModelProperties>
+											</vp:Model>
+										</vp:ModelProperty>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP04_BP07</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP04_BP09</outgoing>
+		</userTask>
+		<manualTask completionQuantity="1" id="BP01_BP03_BP07_BP63_BP01_BP14" isForCompensation="false" name="اطلاع‌رسانی به مشتری" startQuantity="1">
+			<extensionElements>
+				<vp:bounds height="40" width="136" x="658" y="253"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="b4w5i0WGAqACZyii"/>
+						<vp:ModelType Value="BPTask"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP01"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798813004278"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651044"/>
+							<vp:StringProperty Name="userID" Value="BP14"/>
+							<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+							<vp:ModelProperty Name="taskType">
+								<vp:Model id="ID_40577510_2264_2606_0052_000231600070" name="Manual">
+									<vp:VpId Value="yGE5i0WGAqACZyi1"/>
+									<vp:ModelType Value="BPManualTask"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798813025811"/>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP04_BP05</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP01_BP15</outgoing>
+		</manualTask>
+		<exclusiveGateway gatewayDirection="Unspecified" id="BP01_BP03_BP07_BP63_BP04_BP02" name="">
+			<extensionElements>
+				<vp:bounds height="40" width="40" x="360" y="761"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="Gw2Zi0WGAqACZyh5"/>
+						<vp:ModelType Value="BPGateway"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP04"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798812840152"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP02"/>
+							<vp:StringProperty Name="userIDParent" Value="_5wai0WGAqACZw5J"/>
+							<vp:ModelProperty Name="gatewayType">
+								<vp:Model id="ID_50577510_2264_2606_0052_000231600071" name="XOR">
+									<vp:VpId Value="ZI2Zi0WGAqACZyh8"/>
+									<vp:ModelType Value="BPGatewayDataBasedXOR"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798812840230"/>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP04_BP03</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP04_BP05</outgoing>
+			<outgoing>BP01_BP03_BP07_BP63_BP04_BP07</outgoing>
+		</exclusiveGateway>
+		<userTask completionQuantity="1" id="BP01_BP03_BP07_BP63_BP04_BP01" implementation="##unspecified" isForCompensation="false" name="گزارش زمانبندی ارسال سفارش" startQuantity="1">
+			<extensionElements>
+				<vp:bounds height="40" width="178" x="91" y="721"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="2P4pi0WGAqACZyhL"/>
+						<vp:ModelType Value="BPTask"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP04"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798812499739"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP01"/>
+							<vp:StringProperty Name="userIDParent" Value="_5wai0WGAqACZw5J"/>
+							<vp:ModelProperty Name="taskType">
+								<vp:Model id="ID_44577510_2264_2606_0052_000231600072" name="User">
+									<vp:VpId Value="l_Kpi0WGAqACZyhZ"/>
+									<vp:ModelType Value="BPUserTask"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798812553193"/>
+										<vp:ModelProperty Name="implementation">
+											<vp:Model id="ID_64577510_2264_2606_0052_000231600073" name="Implementation">
+												<vp:VpId Value="1_Kpi0WGAqACZyha"/>
+												<vp:ModelType Value="BPImplOther"/>
+												<vp:ModelProperties>
+													<vp:StringProperty Name="pmCreateDateTime" Value="1798812553195"/>
+												</vp:ModelProperties>
+											</vp:Model>
+										</vp:ModelProperty>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP03_BP14</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP04_BP03</outgoing>
+		</userTask>
+		<exclusiveGateway gatewayDirection="Unspecified" id="BP01_BP03_BP07_BP63_BP03_BP11" name="آیا اعتبار مشتری تایید است؟">
+			<extensionElements>
+				<vp:bounds height="40" width="40" x="510" y="556"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="t8_Ri0WGAqACZydt"/>
+						<vp:ModelType Value="BPGateway"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP03"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811939821"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP11"/>
+							<vp:StringProperty Name="userIDParent" Value="m6dqi0WGAqACZw4v"/>
+							<vp:ModelProperty Name="gatewayType">
+								<vp:Model id="ID_34577510_2264_2606_0052_000231600074" name="XOR">
+									<vp:VpId Value="Ii_Ri0WGAqACZydw"/>
+									<vp:ModelType Value="BPGatewayDataBasedXOR"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798811939908"/>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP03_BP12</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP03_BP13</outgoing>
+			<outgoing>BP01_BP03_BP07_BP63_BP03_BP14</outgoing>
+		</exclusiveGateway>
+		<userTask completionQuantity="1" id="BP01_BP03_BP07_BP63_BP03_BP10" implementation="##unspecified" isForCompensation="false" name="اعتبارسنجی مشتری" startQuantity="1">
+			<extensionElements>
+				<vp:bounds height="40" width="123" x="119" y="556"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="X7rRi0WGAqACZydb"/>
+						<vp:ModelType Value="BPTask"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP03"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811901434"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP10"/>
+							<vp:StringProperty Name="userIDParent" Value="m6dqi0WGAqACZw4v"/>
+							<vp:ModelProperty Name="taskType">
+								<vp:Model id="ID_02577510_2264_2606_0052_000231600075" name="User">
+									<vp:VpId Value="2QPRi0WGAqACZydp"/>
+									<vp:ModelType Value="BPUserTask"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798811926683"/>
+										<vp:ModelProperty Name="implementation">
+											<vp:Model id="ID_22577510_2264_2606_0052_000231600076" name="Implementation">
+												<vp:VpId Value="uQPRi0WGAqACZydq"/>
+												<vp:ModelType Value="BPImplOther"/>
+												<vp:ModelProperties>
+													<vp:StringProperty Name="pmCreateDateTime" Value="1798811926685"/>
+												</vp:ModelProperties>
+											</vp:Model>
+										</vp:ModelProperty>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP02_BP13</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP03_BP12</outgoing>
+		</userTask>
+		<userTask completionQuantity="1" id="BP01_BP03_BP07_BP63_BP02_BP09" implementation="##unspecified" isForCompensation="false" name="تهیه و ارسال گزارش به بازاریابی" startQuantity="1">
+			<extensionElements>
+				<vp:bounds height="40" width="186" x="269" y="452"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="koghi0WGAqACZyZH"/>
+						<vp:ModelType Value="BPTask"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP02"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811423049"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP09"/>
+							<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+							<vp:ModelProperty Name="taskType">
+								<vp:Model id="ID_52577510_2264_2606_0052_000231600077" name="User">
+									<vp:VpId Value="onUhi0WGAqACZyZV"/>
+									<vp:ModelType Value="BPUserTask"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798811463237"/>
+										<vp:ModelProperty Name="implementation">
+											<vp:Model id="ID_72577510_2264_2606_0052_000231600100" name="Implementation">
+												<vp:VpId Value="onUhi0WGAqACZyZW"/>
+												<vp:ModelType Value="BPImplOther"/>
+												<vp:ModelProperties>
+													<vp:StringProperty Name="pmCreateDateTime" Value="1798811463237"/>
+												</vp:ModelProperties>
+											</vp:Model>
+										</vp:ModelProperty>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP02_BP10</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP02_BP12</outgoing>
+		</userTask>
+		<manualTask completionQuantity="1" id="BP01_BP03_BP07_BP63_BP01_BP06" isForCompensation="false" name="ارائه شروط جدید و مذاکره" startQuantity="1">
+			<extensionElements>
+				<vp:bounds height="40" width="153" x="454" y="253"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="i_g.i0WGAqACZyT6"/>
+						<vp:ModelType Value="BPTask"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP01"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798810902481"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP06"/>
+							<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+							<vp:ModelProperty Name="taskType">
+								<vp:Model id="ID_26577510_2264_2606_0052_000231600101" name="Manual">
+									<vp:VpId Value="4oY.i0WGAqACZyUI"/>
+									<vp:ModelType Value="BPManualTask"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798810919239"/>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP02_BP07</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP01_BP11</outgoing>
+		</manualTask>
+		<exclusiveGateway gatewayDirection="Unspecified" id="BP01_BP03_BP07_BP63_BP02_BP05" name="آیا پیش فاکتور تایید است؟">
+			<extensionElements>
+				<vp:bounds height="40" width="40" x="510" y="363"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="JF.ei0WGAqACZyTc"/>
+						<vp:ModelType Value="BPGateway"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP02"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798810761764"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP05"/>
+							<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+							<vp:ModelProperty Name="gatewayType">
+								<vp:Model id="ID_56577510_2264_2606_0052_000231600102" name="XOR">
+									<vp:VpId Value="Tl.ei0WGAqACZyTf"/>
+									<vp:ModelType Value="BPGatewayDataBasedXOR"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798810761842"/>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP02_BP06</incoming>
+			<incoming>BP01_BP03_BP07_BP63_BP03_BP13</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP02_BP07</outgoing>
+			<outgoing>BP01_BP03_BP07_BP63_BP02_BP13</outgoing>
+		</exclusiveGateway>
+		<userTask completionQuantity="1" id="BP01_BP03_BP07_BP63_BP02_BP04" implementation="##unspecified" isForCompensation="false" name="بررسی پیش‌فاکتور" startQuantity="1">
+			<extensionElements>
+				<vp:bounds height="40" width="116" x="594" y="363"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="oGKei0WGAqACZyTK"/>
+						<vp:ModelType Value="BPTask"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP02"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798810715653"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP04"/>
+							<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+							<vp:ModelProperty Name="taskType">
+								<vp:Model id="ID_01577510_2264_2606_0052_000231600103" name="User">
+									<vp:VpId Value="ElGei0WGAqACZyTY"/>
+									<vp:ModelType Value="BPUserTask"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798810733128"/>
+										<vp:ModelProperty Name="implementation">
+											<vp:Model id="ID_21577510_2264_2606_0052_000231600104" name="Implementation">
+												<vp:VpId Value="GlGei0WGAqACZyTZ"/>
+												<vp:ModelType Value="BPImplOther"/>
+												<vp:ModelProperties>
+													<vp:StringProperty Name="pmCreateDateTime" Value="1798810733144"/>
+												</vp:ModelProperties>
+											</vp:Model>
+										</vp:ModelProperty>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP01_BP10</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP02_BP06</outgoing>
+		</userTask>
+		<manualTask completionQuantity="1" id="BP01_BP03_BP07_BP63_BP02_BP03" isForCompensation="false" name="بررسی شروط مشتری" startQuantity="1">
+			<extensionElements>
+				<vp:bounds height="40" width="132" x="126" y="363"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="xDdui0WGAqACZySp"/>
+						<vp:ModelType Value="BPTask"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP02"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798810561571"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP03"/>
+							<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+							<vp:ModelProperty Name="taskType">
+								<vp:Model id="ID_11577510_2264_2606_0052_000231600105" name="Manual">
+									<vp:VpId Value="Vdzui0WGAqACZyS3"/>
+									<vp:ModelType Value="BPManualTask"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798810581930"/>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP01_BP12</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP02_BP08</outgoing>
+		</manualTask>
+		<exclusiveGateway gatewayDirection="Unspecified" id="BP01_BP03_BP07_BP63_BP02_BP02" name="آیا شروط مشتری پذیرفته شد؟">
+			<extensionElements>
+				<vp:bounds height="40" width="40" x="172" y="452"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="XjJui0WGAqACZySX"/>
+						<vp:ModelType Value="BPGateway"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP02"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798810520698"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP02"/>
+							<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+							<vp:ModelProperty Name="gatewayType">
+								<vp:Model id="ID_71577510_2264_2606_0052_000231600106" name="XOR">
+									<vp:VpId Value="EzJui0WGAqACZySa"/>
+									<vp:ModelType Value="BPGatewayDataBasedXOR"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798810520776"/>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP02_BP08</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP02_BP10</outgoing>
+			<outgoing>BP01_BP03_BP07_BP63_BP02_BP11</outgoing>
+		</exclusiveGateway>
+		<exclusiveGateway gatewayDirection="Unspecified" id="BP01_BP03_BP07_BP63_BP01_BP05" name="آیا مشتری تایید کرد؟">
+			<extensionElements>
+				<vp:bounds height="40" width="40" x="313" y="253"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="jxmui0WGAqACZyR9"/>
+						<vp:ModelType Value="BPGateway"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP01"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798810474737"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP05"/>
+							<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+							<vp:ModelProperty Name="gatewayType">
+								<vp:Model id="ID_45577510_2264_2606_0052_000231600107" name="XOR">
+									<vp:VpId Value="Mpmui0WGAqACZySA"/>
+									<vp:ModelType Value="BPGatewayDataBasedXOR"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798810474828"/>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP01_BP11</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP01_BP12</outgoing>
+			<outgoing>BP01_BP03_BP07_BP63_BP01_BP13</outgoing>
+		</exclusiveGateway>
+		<userTask completionQuantity="1" id="BP01_BP03_BP07_BP63_BP01_BP04" implementation="##unspecified" isForCompensation="false" name="صدور پیش‌فاکتور" startQuantity="1">
+			<extensionElements>
+				<vp:bounds height="40" width="111" x="666" y="146"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="wYiui0WGAqACZyRv"/>
+						<vp:ModelType Value="BPTask"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP01"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798810440067"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP04"/>
+							<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+							<vp:ModelProperty Name="taskType">
+								<vp:Model id="ID_65577510_2264_2606_0052_000231600110" name="User">
+									<vp:VpId Value="qLqui0WGAqACZyR1"/>
+									<vp:ModelType Value="BPUserTask"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798810459413"/>
+										<vp:ModelProperty Name="implementation">
+											<vp:Model id="ID_55577510_2264_2606_0052_000231600111" name="Implementation">
+												<vp:VpId Value="qLqui0WGAqACZyR2"/>
+												<vp:ModelType Value="BPImplOther"/>
+												<vp:ModelProperties>
+													<vp:StringProperty Name="pmCreateDateTime" Value="1798810459413"/>
+												</vp:ModelProperties>
+											</vp:Model>
+										</vp:ModelProperty>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP01_BP09</incoming>
+			<incoming>BP01_BP03_BP07_BP63_BP01_BP13</incoming>
+			<incoming>BP01_BP03_BP07_BP63_BP02_BP11</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP01_BP10</outgoing>
+		</userTask>
+		<manualTask completionQuantity="1" id="BP01_BP03_BP07_BP63_BP01_BP03" isForCompensation="false" name="مذاکره با مشتری" startQuantity="1">
+			<extensionElements>
+				<vp:bounds height="40" width="108" x="476" y="146"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="Y4Yui0WGAqACZyRa"/>
+						<vp:ModelType Value="BPTask"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP01"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798810395078"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP03"/>
+							<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+							<vp:ModelProperty Name="taskType">
+								<vp:Model id="ID_03577510_2264_2606_0052_000231600112" name="Manual">
+									<vp:VpId Value="4HUui0WGAqACZyRo"/>
+									<vp:ModelType Value="BPManualTask"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798810414599"/>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP01_BP08</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP01_BP09</outgoing>
+		</manualTask>
+		<endEvent id="BP01_BP03_BP07_BP63_BP02_BP01" name="پایان">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="8s5mi0WGAqACZyKC"/>
+						<vp:ModelType Value="BPEndEvent"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP02"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798809482063"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP01"/>
+							<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP02_BP12</incoming>
+			<incoming>BP01_BP03_BP07_BP63_BP01_BP15</incoming>
+			<incoming>BP01_BP03_BP07_BP63_BP03_BP16</incoming>
+		</endEvent>
+		<userTask completionQuantity="1" id="BP01_BP03_BP07_BP63_BP01_BP02" implementation="##unspecified" isForCompensation="false" name="دریافت درخواست خرید مشتری" startQuantity="1">
+			<extensionElements>
+				<vp:bounds height="40" width="174" x="220" y="146"/>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="irumi0WGAqACZyJw"/>
+						<vp:ModelType Value="BPTask"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP01"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798809443665"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP02"/>
+							<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+							<vp:ModelProperty Name="taskType">
+								<vp:Model id="ID_53577510_2264_2606_0052_000231600113" name="User">
+									<vp:VpId Value="kiQui0WGAqACZyRW"/>
+									<vp:ModelType Value="BPUserTask"/>
+									<vp:ModelProperties>
+										<vp:StringProperty Name="pmCreateDateTime" Value="1798810379337"/>
+										<vp:ModelProperty Name="implementation">
+											<vp:Model id="ID_73577510_2264_2606_0052_000231600114" name="Implementation">
+												<vp:VpId Value="0iQui0WGAqACZyRX"/>
+												<vp:ModelType Value="BPImplOther"/>
+												<vp:ModelProperties>
+													<vp:StringProperty Name="pmCreateDateTime" Value="1798810379339"/>
+												</vp:ModelProperties>
+											</vp:Model>
+										</vp:ModelProperty>
+									</vp:ModelProperties>
+								</vp:Model>
+							</vp:ModelProperty>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<incoming>BP01_BP03_BP07_BP63_BP01_BP07</incoming>
+			<outgoing>BP01_BP03_BP07_BP63_BP01_BP08</outgoing>
+		</userTask>
+		<startEvent id="BP01_BP03_BP07_BP63_BP01_BP01" name="شروع">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="NWOmi0WGAqACZyJq"/>
+						<vp:ModelType Value="BPStartEvent"/>
+						<vp:ParentRef Idref="BP01_BP03_BP07_BP63_BP01"/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798809437868"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP01"/>
+							<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+			<outgoing>BP01_BP03_BP07_BP63_BP01_BP07</outgoing>
+		</startEvent>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP01_BP07" name="" sourceRef="BP01_BP03_BP07_BP63_BP01_BP01" targetRef="BP01_BP03_BP07_BP63_BP01_BP02">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="cYO.i0WGAqACZyUo"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811009422"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP07"/>
+							<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP01_BP08" name="" sourceRef="BP01_BP03_BP07_BP63_BP01_BP02" targetRef="BP01_BP03_BP07_BP63_BP01_BP03">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="Uvu.i0WGAqACZyU2"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811017034"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651044"/>
+							<vp:StringProperty Name="userID" Value="BP08"/>
+							<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP01_BP09" name="" sourceRef="BP01_BP03_BP07_BP63_BP01_BP03" targetRef="BP01_BP03_BP07_BP63_BP01_BP04">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="MZ..i0WGAqACZyVG"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811023756"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP09"/>
+							<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP01_BP10" name="" sourceRef="BP01_BP03_BP07_BP63_BP01_BP04" targetRef="BP01_BP03_BP07_BP63_BP02_BP04">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="skR.i0WGAqACZyVW"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811034189"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP10"/>
+							<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP02_BP06" name="" sourceRef="BP01_BP03_BP07_BP63_BP02_BP04" targetRef="BP01_BP03_BP07_BP63_BP02_BP05">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="mzJ.i0WGAqACZyVk"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811045081"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP06"/>
+							<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP02_BP07" name="خیر" sourceRef="BP01_BP03_BP07_BP63_BP02_BP05" targetRef="BP01_BP03_BP07_BP63_BP01_BP06">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="qHoBi0WGAqACZyWe"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811180565"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP07"/>
+							<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP01_BP11" name="" sourceRef="BP01_BP03_BP07_BP63_BP01_BP06" targetRef="BP01_BP03_BP07_BP63_BP01_BP05">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="WvyBi0WGAqACZyXM"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811238234"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP11"/>
+							<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP01_BP12" name="خیر" sourceRef="BP01_BP03_BP07_BP63_BP01_BP05" targetRef="BP01_BP03_BP07_BP63_BP02_BP03">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="JUuBi0WGAqACZyXa"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811275940"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP12"/>
+							<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP01_BP13" name="بله" sourceRef="BP01_BP03_BP07_BP63_BP01_BP05" targetRef="BP01_BP03_BP07_BP63_BP01_BP04">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="iCtBi0WGAqACZyYG"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811341841"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP13"/>
+							<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP02_BP08" name="" sourceRef="BP01_BP03_BP07_BP63_BP02_BP03" targetRef="BP01_BP03_BP07_BP63_BP02_BP02">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="r8nBi0WGAqACZyYo"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811390965"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP08"/>
+							<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP02_BP10" name="خیر" sourceRef="BP01_BP03_BP07_BP63_BP02_BP02" targetRef="BP01_BP03_BP07_BP63_BP02_BP09">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="AaBhi0WGAqACZyaA"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811551104"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP10"/>
+							<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP02_BP11" name="بله" sourceRef="BP01_BP03_BP07_BP63_BP02_BP02" targetRef="BP01_BP03_BP07_BP63_BP01_BP04">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="BC8Ri0WGAqACZyb2"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811743264"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP11"/>
+							<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP02_BP12" name="" sourceRef="BP01_BP03_BP07_BP63_BP02_BP09" targetRef="BP01_BP03_BP07_BP63_BP02_BP01">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="bUDRi0WGAqACZydQ"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811878070"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP12"/>
+							<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP02_BP13" name="بله" sourceRef="BP01_BP03_BP07_BP63_BP02_BP05" targetRef="BP01_BP03_BP07_BP63_BP03_BP10">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="bjkxi0WGAqACZyeS"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798811982966"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP13"/>
+							<vp:StringProperty Name="userIDParent" Value="KW5qi0WGAqACZw4d"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP03_BP12" name="" sourceRef="BP01_BP03_BP07_BP63_BP03_BP10" targetRef="BP01_BP03_BP07_BP63_BP03_BP11">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="A2qxi0WGAqACZye8"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798812030656"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP12"/>
+							<vp:StringProperty Name="userIDParent" Value="m6dqi0WGAqACZw4v"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP03_BP13" name="خیر" sourceRef="BP01_BP03_BP07_BP63_BP03_BP11" targetRef="BP01_BP03_BP07_BP63_BP02_BP05">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="1yrxi0WGAqACZygg"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798812161259"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP13"/>
+							<vp:StringProperty Name="userIDParent" Value="m6dqi0WGAqACZw4v"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP03_BP14" name="بله" sourceRef="BP01_BP03_BP07_BP63_BP03_BP11" targetRef="BP01_BP03_BP07_BP63_BP04_BP01">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="0SWpi0WGAqACZyhk"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798812574859"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP14"/>
+							<vp:StringProperty Name="userIDParent" Value="m6dqi0WGAqACZw4v"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP04_BP03" name="" sourceRef="BP01_BP03_BP07_BP63_BP04_BP01" targetRef="BP01_BP03_BP07_BP63_BP04_BP02">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="nMLZi0WGAqACZyiQ"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798812943161"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651044"/>
+							<vp:StringProperty Name="userID" Value="BP03"/>
+							<vp:StringProperty Name="userIDParent" Value="_5wai0WGAqACZw5J"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP04_BP05" name="" sourceRef="BP01_BP03_BP07_BP63_BP04_BP02" targetRef="BP01_BP03_BP07_BP63_BP01_BP14">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="aUw5i0WGAqACZyio"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798813004438"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP05"/>
+							<vp:StringProperty Name="userIDParent" Value="_5wai0WGAqACZw5J"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP01_BP15" name="" sourceRef="BP01_BP03_BP07_BP63_BP01_BP14" targetRef="BP01_BP03_BP07_BP63_BP02_BP01">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="Uri5i0WGAqACZyjJ"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798813064522"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP15"/>
+							<vp:StringProperty Name="userIDParent" Value="CMWqi0WGAqACZw3v"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP04_BP07" name="" sourceRef="BP01_BP03_BP07_BP63_BP04_BP02" targetRef="BP01_BP03_BP07_BP63_BP04_BP06">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="pFW5i0WGAqACZyjl"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798813100581"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP07"/>
+							<vp:StringProperty Name="userIDParent" Value="_5wai0WGAqACZw5J"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP04_BP09" name="" sourceRef="BP01_BP03_BP07_BP63_BP04_BP06" targetRef="BP01_BP03_BP07_BP63_BP04_BP08">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="r_L5i0WGAqACZykL"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798813208565"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651076"/>
+							<vp:StringProperty Name="userID" Value="BP09"/>
+							<vp:StringProperty Name="userIDParent" Value="_5wai0WGAqACZw5J"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP04_BP11" name="" sourceRef="BP01_BP03_BP07_BP63_BP04_BP08" targetRef="BP01_BP03_BP07_BP63_BP03_BP15">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="nZMFi0WGAqACZylI"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798813305273"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651044"/>
+							<vp:StringProperty Name="userID" Value="BP11"/>
+							<vp:StringProperty Name="userIDParent" Value="_5wai0WGAqACZw5J"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+		<sequenceFlow id="BP01_BP03_BP07_BP63_BP03_BP16" name="" sourceRef="BP01_BP03_BP07_BP63_BP03_BP15" targetRef="BP01_BP03_BP07_BP63_BP02_BP01">
+			<extensionElements>
+				<vp:Extensions>
+					<vp:ModelExtension>
+						<vp:VpId Value="5I.Fi0WGAqACZymK"/>
+						<vp:ModelType Value="BPSequenceFlow"/>
+						<vp:ParentRef/>
+						<vp:ModelProperties>
+							<vp:StringProperty Name="pmCreateDateTime" Value="1798813380903"/>
+							<vp:StringProperty Name="pmLastModified" Value="1798817651060"/>
+							<vp:StringProperty Name="userID" Value="BP16"/>
+							<vp:StringProperty Name="userIDParent" Value="m6dqi0WGAqACZw4v"/>
+						</vp:ModelProperties>
+					</vp:ModelExtension>
+				</vp:Extensions>
+			</extensionElements>
+		</sequenceFlow>
+	</process>
+	<bpmndi:BPMNDiagram id="diagram-_1" name="SAL-GN-PRS-001">
+		<bpmndi:BPMNPlane bpmnElement="collaboration-_1" id="plane-_1">
+			<bpmndi:BPMNShape id="ID_22337510_2264_2606_0052_000231600001">
+				<omgdc:Bounds height="116" width="239" x="30" y="6"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP04" id="ID_32337510_2264_2606_0052_000231600002" isHorizontal="true">
+				<omgdc:Bounds height="158" width="784" x="50" y="662"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP03" id="ID_56337510_2264_2606_0052_000231600003" isHorizontal="true">
+				<omgdc:Bounds height="150" width="784" x="50" y="512"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP02" id="ID_61337510_2264_2606_0052_000231600004" isHorizontal="true">
+				<omgdc:Bounds height="197" width="784" x="50" y="315"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP01" id="ID_25337510_2264_2606_0052_000231600005" isHorizontal="true">
+				<omgdc:Bounds height="185" width="784" x="50" y="130"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP03_BP15" id="ID_33337510_2264_2606_0052_000231600006">
+				<omgdc:Bounds height="40" width="158" x="573" y="596"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP04_BP08" id="ID_37337510_2264_2606_0052_000231600007">
+				<omgdc:Bounds height="40" width="194" x="555" y="682"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP04_BP06" id="ID_70737510_2264_2606_0052_000231600010">
+				<omgdc:Bounds height="40" width="85" x="338" y="682"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP01_BP14" id="ID_34737510_2264_2606_0052_000231600011">
+				<omgdc:Bounds height="40" width="136" x="658" y="253"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP04_BP02" id="ID_06737510_2264_2606_0052_000231600012">
+				<omgdc:Bounds height="40" width="40" x="360" y="761"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP04_BP01" id="ID_61737510_2264_2606_0052_000231600013">
+				<omgdc:Bounds height="40" width="178" x="91" y="721"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP03_BP11" id="ID_75737510_2264_2606_0052_000231600014">
+				<omgdc:Bounds height="40" width="40" x="510" y="556"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP03_BP10" id="ID_27737510_2264_2606_0052_000231600015">
+				<omgdc:Bounds height="40" width="123" x="119" y="556"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP02_BP09" id="ID_10077510_2264_2606_0052_000231600016">
+				<omgdc:Bounds height="40" width="186" x="269" y="452"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP01_BP06" id="ID_54077510_2264_2606_0052_000231600017">
+				<omgdc:Bounds height="40" width="153" x="454" y="253"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP02_BP05" id="ID_52077510_2264_2606_0052_000231600020">
+				<omgdc:Bounds height="40" width="40" x="510" y="363"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP02_BP04" id="ID_36077510_2264_2606_0052_000231600021">
+				<omgdc:Bounds height="40" width="116" x="594" y="363"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP02_BP03" id="ID_31077510_2264_2606_0052_000231600022">
+				<omgdc:Bounds height="40" width="132" x="126" y="363"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP02_BP02" id="ID_55077510_2264_2606_0052_000231600023">
+				<omgdc:Bounds height="40" width="40" x="172" y="452"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP01_BP05" id="ID_53077510_2264_2606_0052_000231600024">
+				<omgdc:Bounds height="40" width="40" x="313" y="253"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP01_BP04" id="ID_37077510_2264_2606_0052_000231600025">
+				<omgdc:Bounds height="40" width="111" x="666" y="146"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP01_BP03" id="ID_70477510_2264_2606_0052_000231600026">
+				<omgdc:Bounds height="40" width="108" x="476" y="146"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP02_BP01" id="ID_42477510_2264_2606_0052_000231600027">
+				<omgdc:Bounds height="20" width="20" x="642" y="462"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP01_BP02" id="ID_26477510_2264_2606_0052_000231600030">
+				<omgdc:Bounds height="40" width="174" x="220" y="146"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63_BP01_BP01" id="ID_21477510_2264_2606_0052_000231600031">
+				<omgdc:Bounds height="20" width="20" x="118" y="156"/>
+			</bpmndi:BPMNShape>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP01_BP07" id="ID_25477510_2264_2606_0052_000231600032">
+				<omgdi:waypoint x="138" y="166"/>
+				<omgdi:waypoint x="219" y="166"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP01_BP08" id="ID_23477510_2264_2606_0052_000231600033">
+				<omgdi:waypoint x="394" y="166"/>
+				<omgdi:waypoint x="475" y="166"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP01_BP09" id="ID_67477510_2264_2606_0052_000231600034">
+				<omgdi:waypoint x="584" y="166"/>
+				<omgdi:waypoint x="665" y="166"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP01_BP10" id="ID_60277510_2264_2606_0052_000231600035">
+				<omgdi:waypoint x="745" y="186"/>
+				<omgdi:waypoint x="745" y="230"/>
+				<omgdi:waypoint x="652" y="230"/>
+				<omgdi:waypoint x="652" y="362"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP02_BP06" id="ID_54277510_2264_2606_0052_000231600036">
+				<omgdi:waypoint x="593" y="383"/>
+				<omgdi:waypoint x="550" y="383"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP02_BP07" id="ID_12277510_2264_2606_0052_000231600037">
+				<omgdi:waypoint x="530" y="363"/>
+				<omgdi:waypoint x="530" y="293"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP01_BP11" id="ID_56277510_2264_2606_0052_000231600040">
+				<omgdi:waypoint x="453" y="273"/>
+				<omgdi:waypoint x="353" y="273"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP01_BP12" id="ID_11277510_2264_2606_0052_000231600041">
+				<omgdi:waypoint x="312" y="273"/>
+				<omgdi:waypoint x="192" y="273"/>
+				<omgdi:waypoint x="192" y="362"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP01_BP13" id="ID_55277510_2264_2606_0052_000231600042">
+				<omgdi:waypoint x="333" y="253"/>
+				<omgdi:waypoint x="333" y="219"/>
+				<omgdi:waypoint x="721" y="219"/>
+				<omgdi:waypoint x="721" y="186"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP02_BP08" id="ID_53277510_2264_2606_0052_000231600043">
+				<omgdi:waypoint x="192" y="403"/>
+				<omgdi:waypoint x="192" y="452"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP02_BP10" id="ID_57277510_2264_2606_0052_000231600044">
+				<omgdi:waypoint x="212" y="472"/>
+				<omgdi:waypoint x="268" y="472"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP02_BP11" id="ID_50677510_2264_2606_0052_000231600045">
+				<omgdi:waypoint x="171" y="472"/>
+				<omgdi:waypoint x="113" y="472"/>
+				<omgdi:waypoint x="113" y="206"/>
+				<omgdi:waypoint x="700" y="206"/>
+				<omgdi:waypoint x="700" y="186"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP02_BP12" id="ID_14677510_2264_2606_0052_000231600046">
+				<omgdi:waypoint x="455" y="472"/>
+				<omgdi:waypoint x="642" y="472"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP02_BP13" id="ID_62677510_2264_2606_0052_000231600047">
+				<omgdi:waypoint x="509" y="383"/>
+				<omgdi:waypoint x="488" y="383"/>
+				<omgdi:waypoint x="488" y="527"/>
+				<omgdi:waypoint x="180" y="527"/>
+				<omgdi:waypoint x="180" y="555"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP03_BP12" id="ID_26677510_2264_2606_0052_000231600050">
+				<omgdi:waypoint x="242" y="576"/>
+				<omgdi:waypoint x="509" y="576"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP03_BP13" id="ID_21677510_2264_2606_0052_000231600051">
+				<omgdi:waypoint x="530" y="556"/>
+				<omgdi:waypoint x="530" y="403"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP03_BP14" id="ID_25677510_2264_2606_0052_000231600052">
+				<omgdi:waypoint x="530" y="596"/>
+				<omgdi:waypoint x="530" y="641"/>
+				<omgdi:waypoint x="180" y="641"/>
+				<omgdi:waypoint x="180" y="720"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP04_BP03" id="ID_43677510_2264_2606_0052_000231600053">
+				<omgdi:waypoint x="180" y="761"/>
+				<omgdi:waypoint x="180" y="781"/>
+				<omgdi:waypoint x="359" y="781"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP04_BP05" id="ID_07677510_2264_2606_0052_000231600054">
+				<omgdi:waypoint x="400" y="781"/>
+				<omgdi:waypoint x="768" y="781"/>
+				<omgdi:waypoint x="768" y="293"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP01_BP15" id="ID_20177510_2264_2606_0052_000231600055">
+				<omgdi:waypoint x="726" y="293"/>
+				<omgdi:waypoint x="726" y="472"/>
+				<omgdi:waypoint x="661" y="472"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP04_BP07" id="ID_44177510_2264_2606_0052_000231600056">
+				<omgdi:waypoint x="380" y="761"/>
+				<omgdi:waypoint x="380" y="722"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP04_BP09" id="ID_74177510_2264_2606_0052_000231600057">
+				<omgdi:waypoint x="423" y="702"/>
+				<omgdi:waypoint x="554" y="702"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP04_BP11" id="ID_06177510_2264_2606_0052_000231600060">
+				<omgdi:waypoint x="652" y="681"/>
+				<omgdi:waypoint x="652" y="636"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="BP01_BP03_BP07_BP63_BP03_BP16" id="ID_76177510_2264_2606_0052_000231600061">
+				<omgdi:waypoint x="652" y="595"/>
+				<omgdi:waypoint x="652" y="481"/>
+			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNShape bpmnElement="BP01_BP03_BP07_BP63" id="ID_71177510_2264_2606_0052_000231600062" isHorizontal="true">
+				<omgdc:Bounds height="690" width="804" x="30" y="130"/>
+			</bpmndi:BPMNShape>
+		</bpmndi:BPMNPlane>
+	</bpmndi:BPMNDiagram>
+</definitions>
